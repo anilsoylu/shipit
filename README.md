@@ -1,5 +1,7 @@
 # Ship Docs Pack
 
+> Superseded by [famiglia](https://github.com/anilsoylu/famiglia-agent-skills). This repo is archived and no longer updated.
+
 Reusable agent instructions for building mobile (Expo) and web (Next.js /
 TanStack Start) products fast.
 
